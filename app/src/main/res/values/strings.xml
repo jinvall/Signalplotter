@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">SignalLock</string>
+    <string name="scanner_subtitle">RF SPECTRUM &amp; TARGET ACQUISITION</string>
+    <string name="scan_active">SCANNING</string>
+    <string name="scan_paused">PAUSED</string>
+    <string name="filter_all">ALL</string>
+    <string name="filter_wifi">WI-FI</string>
+    <string name="filter_bt">BT / BLE</string>
+    <string name="lock_target">LOCK TARGET</string>
+    <string name="unlock_target">UNLOCK</string>
+    <string name="radar_title">TARGET RADAR</string>
+    <string name="permissions_required_title">Radio &amp; Sensor Access Required</string>
+    <string name="permissions_required_body">SignalLock needs Location, Wi-Fi, and Bluetooth scan permissions to read live SSID/BSSID, MAC addresses, and RSSI signal strengths from nearby radios.</string>
+    <string name="grant_permissions">GRANT ACCESS</string>
+    <string name="enable_bluetooth">ENABLE BT</string>
+    <string name="no_signals_yet">Scanning nearby RF spectrum…</string>
+    <string name="no_signals_hint">Ensure Wi-Fi and Bluetooth radios are powered on. Tap Scan Now to trigger an immediate sweep.</string>
+    <string name="scan_now">SCAN NOW</string>
+    <string name="heading_locked_initial">INITIAL BEARING LOCKED</string>
+    <string name="heading_calibrated">HEADING VERIFIED</string>
+    <string name="calibration_prompt_title">HEADING CALIBRATION CHECK</string>
+    <string name="answer_yes">YES</string>
+    <string name="answer_no">NO</string>
+    <string name="reset_lock">RE-CENTER LOCK</string>
+    <string name="north_up">N-UP</string>
+    <string name="heading_up">HDG-UP</string>
+    <string name="overview_radar_title">FULL-SPECTRUM RADAR</string>
+    <string name="nav_signals">Signals</string>
+    <string name="nav_overview_map">Overview Map</string>
+</resources>

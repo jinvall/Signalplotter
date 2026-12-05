@@ -1,0 +1,6 @@
+{
+  "name": "SignalLock",
+  "description": "Wi-Fi and Bluetooth signal scanner with sensor-assisted radar target locking and confidence-gated heading calibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
